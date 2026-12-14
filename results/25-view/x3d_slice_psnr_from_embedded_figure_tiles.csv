@@ -1,0 +1,16 @@
+index,Figure,Category,Scene,PPT slide,Plane,Slice index (zero-based),PPT display window,Evaluation image source,R2-Gaussian (dB),FaCT-GS (dB),Spectral-GS (dB),GR-Gaussian (dB),VG-Gaussian (dB)
+0,Fig. 5,HO,Chest,31,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",32.0247,31.9737,32.2631,32.1699,33.7742
+1,Fig. 5,HO,Foot,31,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",29.8469,29.8395,29.8926,30.1102,30.2657
+2,Fig. 5,HO,Head,31,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",33.6981,33.9129,33.4055,33.8642,35.4647
+3,Fig. 5,HO,Jaw,31,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",33.6073,34.0768,33.7787,33.5346,34.8446
+4,Fig. 5,HO,Pancreas,31,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",32.7699,32.7904,33.2936,32.3458,35.4424
+5,Fig. 6,BS,Bonsai,33,XZ,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",32.6139,32.1369,32.05,32.8735,32.3959
+6,Fig. 6,BS,Beetle,33,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",37.1676,36.9218,37.0114,36.7129,37.3178
+7,Fig. 6,BS,Broccoli,33,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",32.0717,31.8947,31.9659,32.3497,32.9734
+8,Fig. 6,BS,Kingsnake,33,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",38.5876,38.5794,38.381,38.3899,38.4613
+9,Fig. 6,BS,Pepper,33,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",37.5657,37.3341,37.2886,37.7154,38.2293
+10,Fig. 7,AO,Backpack,35,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",29.8644,28.9073,28.6144,29.7021,28.3846
+11,Fig. 7,AO,Engine,35,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",35.7209,35.6236,35.8939,35.8399,38.1941
+12,Fig. 7,AO,Mount,35,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",39.3812,39.6211,38.4913,39.5748,39.7996
+13,Fig. 7,AO,Present,35,XY,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",33.871,34.184,34.4238,33.4978,36.1828
+14,Fig. 7,AO,Teapot,35,XZ,128,"[0, 1]","Embedded 8-bit grayscale tiles, sampled at 256 x 256 pixel centers",39.6091,39.8352,39.4227,39.0196,40.2944
