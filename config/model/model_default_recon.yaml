@@ -1,0 +1,13 @@
+# =============================================================================
+# Model defaults — cone-beam CT reconstruction framework (baseline pipeline)
+# =============================================================================
+num_gaussians: 50000
+data_source_path: "data/your_scene/your_scene.pickle"
+model_path: "models/recon/0_chest_cone"
+init_mode: 'uniform'
+density_rescale: 0.15
+scale_min: 0.0005
+scale_max: 0.5
+scale_init_factor: 1.0
+seed: 42
+eval: True

@@ -1,0 +1,5 @@
+data_source_path: "data/synthetic_dataset/cone_ntrain_50_angle_360/1_pepper_cone"
+model_path: "models/recon/1_pepper_cone"
+target: "recon"
+eval: True
+vol_name: "vol_gt"
